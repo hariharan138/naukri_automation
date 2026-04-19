@@ -1,0 +1,15 @@
+{
+  "name": "naukri-auto-apply",
+  "version": "1.0.0",
+  "description": "Automated job application bot for Naukri.com",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "puppeteer": "^19.2.2",
+    "pdf2pic": "^2.1.7",
+    "tesseract.js": "^4.1.1"
+  }
+}

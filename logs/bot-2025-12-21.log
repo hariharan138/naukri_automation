@@ -1,0 +1,35 @@
+[2025-12-21T17:04:45.718Z] [INFO] 
+📋 Configuration Loaded:
+[2025-12-21T17:04:45.718Z] [INFO]   Email: hariharan98704@gmail.com
+[2025-12-21T17:04:45.718Z] [INFO]   Keyword: Fullstack developer
+[2025-12-21T17:04:45.718Z] [INFO]   Max Applications: 10
+
+[2025-12-21T17:04:45.718Z] [INFO]   Location: Bangalore
+[2025-12-21T17:04:45.718Z] [INFO] Starting Naukri auto-apply bot...
+
+[2025-12-21T17:04:45.720Z] [INFO] Launching browser in headless mode...
+[2025-12-21T17:04:46.035Z] [SUCCESS] Browser launched successfully
+[2025-12-21T17:04:46.064Z] [INFO] Login attempt 1/3
+[2025-12-21T17:04:46.064Z] [INFO] 
+📝 Step 1/3: Logging in...
+[2025-12-21T17:05:21.153Z] [ERROR] Login attempt 1 failed: Waiting for selector `#login_Layer` failed: Waiting failed: 30000ms exceeded
+[2025-12-21T17:05:21.253Z] [WARNING] Retrying login after delay...
+[2025-12-21T17:06:33.176Z] [INFO]   Email: hariharan98704@gmail.com
+[2025-12-21T17:06:33.176Z] [INFO] 
+📋 Configuration Loaded:
+[2025-12-21T17:06:33.176Z] [INFO]   Keyword: Fullstack developer
+[2025-12-21T17:06:33.176Z] [INFO]   Location: Bangalore
+[2025-12-21T17:06:33.176Z] [INFO]   Max Applications: 10
+
+[2025-12-21T17:06:33.176Z] [INFO] Starting Naukri auto-apply bot...
+
+[2025-12-21T17:06:33.178Z] [INFO] Launching browser in headless mode...
+[2025-12-21T17:06:33.497Z] [SUCCESS] Browser launched successfully
+[2025-12-21T17:06:33.527Z] [INFO] Login attempt 1/3
+[2025-12-21T17:06:33.527Z] [INFO] 
+📝 Step 1/3: Logging in...
+[2025-12-21T17:07:09.253Z] [ERROR] Login attempt 1 failed: Waiting for selector `#login_Layer` failed: Waiting failed: 30000ms exceeded
+[2025-12-21T17:07:09.346Z] [WARNING] Retrying login after delay...
+[2025-12-21T17:07:11.848Z] [INFO] Login attempt 2/3
+[2025-12-21T17:07:47.556Z] [ERROR] Login attempt 2 failed: Waiting for selector `#login_Layer` failed: Waiting failed: 30000ms exceeded
+[2025-12-21T17:07:47.631Z] [WARNING] Retrying login after delay...
